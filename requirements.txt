@@ -1,0 +1,14 @@
+numpy
+pandas
+matplotlib
+seaborn
+scikit-learn
+scipy
+statsmodels
+nltk
+datasets
+gensim
+wordcloud
+tqdm
+ipython
+jupyter
